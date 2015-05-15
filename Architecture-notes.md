@@ -1,0 +1,2 @@
+# IDs
+Current system with facility AND common ID is unwieldy and confusing. Possible solution is to adopt an accession system, load records with a facility ID first, then "accession" them to the DCIC-provided ID when it becomes available.
