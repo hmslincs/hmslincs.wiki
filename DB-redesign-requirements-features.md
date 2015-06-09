@@ -3,3 +3,4 @@
 * export/transfer datasets to archival-quality repository
   * SWORD?
 * annotation with NISO JATS
+* linked data / FAIRport - http://datafairport.org/
